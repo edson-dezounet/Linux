@@ -12,9 +12,14 @@ git log --graph
 
 
 git diff
+git diff --name-only
 
 git show <hash commit>
 git show 7a07e24a0624f31e37498ac3f7168c8177b4631b
+
+
+# Voltando uma versão antes do commit
+git checkout <arquivo>
 
 
 ssh -T -p 443 git@ssh.github.com
