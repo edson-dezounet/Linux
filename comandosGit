@@ -1,0 +1,13 @@
+
+git config --global edson.dezounet "Edson Dezounet"
+git config --global edson.dezounet dezounet@gmail.com
+
+git config --list
+
+# Configura o GIT no diretório corrente
+git init
+
+ssh -T -p 443 git@ssh.github.com
+ssh -T -p 443 edson-dezounet@ssh.github.com
+
+
