@@ -11,6 +11,8 @@ git log
 git log --graph
 
 
+git diff
+
 git show <hash commit>
 git show 7a07e24a0624f31e37498ac3f7168c8177b4631b
 
