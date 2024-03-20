@@ -18,8 +18,11 @@ git show <hash commit>
 git show 7a07e24a0624f31e37498ac3f7168c8177b4631b
 
 
-# Voltando uma versão antes do commit
+# Voltando uma versão do arquivo antes do commit.
 git checkout <arquivo>
+
+# Para descartar as mudanças no arquivo quando ele já está marcado como stagged
+git restore <arquivo>
 
 
 ssh -T -p 443 git@ssh.github.com
