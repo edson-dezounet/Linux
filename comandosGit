@@ -47,6 +47,18 @@ git log --> mostra os hash dos commit
 git reset --soft 7a07e24a0624f31e37498ac3f7168c8177b4631b
 
 
+# Adicionando um reposit√rio remoto
+git remote add origin git@github.com:edson-dezounet/Linux.git
+git branch -M main
+git push -u origin main
+
+git remote
+git remote -v
+
+# Enviar as modifica√√es locais para o reposit√ro no Github.
+# origin - Repositorio padrao local
+# master - Repositorio padrao remoto
+git push -u origin master
 
 
 
