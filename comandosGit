@@ -42,6 +42,9 @@ git reset [--mixed | --soft | --hard | --merge | --keep]
 	--merge	reset HEAD, index and working tree
 	--keep	reset HEAD but keep local changes
 
+git reset --soft <hash do commit que se deseja voltar (antes do último)>
+git log --> mostra os hash dos commit
+git reset --soft 7a07e24a0624f31e37498ac3f7168c8177b4631b
 
 
 
