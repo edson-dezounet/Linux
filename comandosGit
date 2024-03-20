@@ -61,6 +61,9 @@ git remote -v
 git push -u origin main
 
 
+# Clonando repositorios
+git clone <URL HTTP ou SSH do repositorio>
+git clone git@github.com:edson-dezounet/documentacao.git
 
 
 # Testar o acesso ao GIT via SSH tunelado na porta 443
