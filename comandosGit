@@ -30,7 +30,13 @@ git add <arquivo>
 # Commit de apenas um arquivo
 git commit <arquivo> -m "Comandos"
 
+# Commit de todos os arquivos
+git commit -am "Comandos"
 
+
+
+
+# Testar o acesso ao GIT via SSH tunelado na porta 443
 ssh -T -p 443 git@ssh.github.com
 ssh -T -p 443 edson-dezounet@ssh.github.com
 
