@@ -1,6 +1,6 @@
 
-git config --global edson.dezounet "Edson Dezounet"
-git config --global edson.dezounet dezounet@gmail.com
+git config --global user.name "Edson Dezounet"
+git config --global user.email dezounet@gmail.com
 
 git config --list
 
