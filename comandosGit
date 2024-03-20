@@ -24,6 +24,12 @@ git checkout <arquivo>
 # Para descartar as mudanças no arquivo quando ele já está marcado como staged
 git restore --staged <arquivo>
 
+# Adiciona arquivo para o modo staged
+git add <arquivo>
+
+# Commit de apenas um arquivo
+git commit <arquivo> -m "Comandos"
+
 
 ssh -T -p 443 git@ssh.github.com
 ssh -T -p 443 edson-dezounet@ssh.github.com
