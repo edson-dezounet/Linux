@@ -57,8 +57,9 @@ git remote -v
 
 # Enviar as modifica√√es locais para o reposit√ro no Github.
 # origin - Repositorio padrao local
-# master - Repositorio padrao remoto
-git push -u origin master
+# main - Repositorio padrao remoto
+git push -u origin main
+
 
 
 
