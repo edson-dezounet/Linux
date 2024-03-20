@@ -7,6 +7,14 @@ git config --list
 # Configura o GIT no diretório corrente
 git init
 
+git log
+git log --graph
+
+
+git show <hash commit>
+git show 7a07e24a0624f31e37498ac3f7168c8177b4631b
+
+
 ssh -T -p 443 git@ssh.github.com
 ssh -T -p 443 edson-dezounet@ssh.github.com
 
