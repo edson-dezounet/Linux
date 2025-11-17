@@ -1,6 +1,6 @@
 
-git config --global user.name "Edson Dezounet"
-git config --global user.email dezounet@gmail.com
+git config --global user.name "<username>"
+git config --global user.email <e-mail>
 
 git config --list
 
@@ -28,7 +28,7 @@ git show <hash commit>
 git show 7a07e24a0624f31e37498ac3f7168c8177b4631b
 
 
-# Voltando uma versão do arquivo antes do commit.
+# Voltando uma versÃ£o do arquivo antes do commit.
 git checkout <arquivo>
 
 # Para descartar as mudanças no arquivo quando ele já está marcado como staged
@@ -38,7 +38,7 @@ git restore --staged <arquivo>
 git reset [--mixed | --soft | --hard | --merge | --keep]
 	--mixed	reset HEAD and index lta os arquivos gravados no commit para o modified
 	--soft	reset only HEAD - Volta os arquivos gravados no commit para o staged
-	--hard	reset HEAD, index and working tree - Mata todas as alterações feitas no último commit
+	--hard	reset HEAD, index and working tree - Mata todas as alteraÃ§Ãµes feitas no Ãºltimo commit
 	--merge	reset HEAD, index and working tree
 	--keep	reset HEAD but keep local changes
 
@@ -47,7 +47,7 @@ git log --> mostra os hash dos commit
 git reset --soft 7a07e24a0624f31e37498ac3f7168c8177b4631b
 
 
-# Adicionando um reposit�rio remoto
+# Adicionando um repositóio remoto
 git remote add origin git@github.com:edson-dezounet/Linux.git
 git branch -M main
 git push -u origin main
@@ -55,7 +55,7 @@ git push -u origin main
 git remote
 git remote -v
 
-# Enviar as modifica��es locais para o reposit�ro no Github.
+# Enviar as modificações locais para o repositóro no Github.
 # origin - Repositorio padrao local
 # main - Repositorio padrao remoto
 git push -u origin main
