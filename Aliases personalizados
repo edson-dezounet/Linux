@@ -7,5 +7,5 @@ alias grep="grep --color"
 export MANPAGER="/usr/bin/most -s"
 export HISTTIMEFORMAT="%d/%m/%Y %T "
 LS_COLORS=$LS_COLORS:'di=1;36:ln=93'; export LS_COLORS
-export PS1='\[\033[01;32m\][DEZOUNET]:\[\033[01;36m\]\w\[\033[01;37m\]\$\[\033[00m\] '
+export PS1='\[\033[01;32m\][Seu-Nome]:\[\033[01;36m\]\w\[\033[01;37m\]\$\[\033[00m\] '
 
