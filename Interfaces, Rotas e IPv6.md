@@ -53,7 +53,9 @@ sudo sysctl -w net.ipv6.conf.default.disable_ipv6=1
 sudo sysctl -w net.ipv6.conf.lo.disable_ipv6=1
 ```
 
-`vim /etc/sysctl.conf`
+```bash
+vim /etc/sysctl.conf
+```
 
 ```bash
 net.ipv6.conf.all.disable_ipv6=1
@@ -69,7 +71,9 @@ sysctl -p
 
 ### Modificando o Grub para não carregar o IPv6
 
-`vim  /etc/default/grub`
+```bash
+vim  /etc/default/grub
+```
 
 ```bash
 GRUB_CMDLINE_LINUX_DEFAULT="quiet splash ipv6.disable=1"
