@@ -1,7 +1,10 @@
+## Configurações para deixar o VIM com a sua cara
+
+```bash
 syntax on
 set mouse-=a
 
-" Cor dos coment�rios dentro dos arquivos.
+" Cor dos comentários dentro dos arquivos.
 hi Comment    cterm=none    ctermfg=7 ctermbg=none
 
 " Tabs com tamanho de 4 espacos
@@ -14,3 +17,4 @@ Mudando o thema
 color desert
      Different color schemes are available under the directory
 /usr/share/vim/vim<version>/colors/
+```

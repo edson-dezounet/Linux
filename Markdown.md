@@ -3,6 +3,7 @@
 Aqui estão as formatações mais usadas em arquivos Markdown:
 
 ## Títulos
+
 ```markdown
 # Título 1
 ## Título 2
@@ -13,6 +14,7 @@ Aqui estão as formatações mais usadas em arquivos Markdown:
 ```
 
 ## Ênfase de Texto
+
 ```markdown
 *itálico* ou _itálico_
 **negrito** ou __negrito__
@@ -23,6 +25,7 @@ Aqui estão as formatações mais usadas em arquivos Markdown:
 ## Listas
 
 **Listas não ordenadas:**
+
 ```markdown
 - Item 1
 - Item 2
@@ -32,6 +35,7 @@ Aqui estão as formatações mais usadas em arquivos Markdown:
 ```
 
 **Listas ordenadas:**
+
 ```markdown
 1. Primeiro
 2. Segundo
@@ -39,6 +43,7 @@ Aqui estão as formatações mais usadas em arquivos Markdown:
 ```
 
 ## Links e Imagens
+
 ```markdown
 [Texto do link](https://exemplo.com)
 [Link com título](https://exemplo.com "Título")
@@ -46,26 +51,29 @@ Aqui estão as formatações mais usadas em arquivos Markdown:
 ```
 
 ## Blocos de Código
+
 **Código inline:**
+
 ```markdown
 Use `código aqui` no meio do texto
 ```
 
 **Bloco de código:**
+
 ````markdown
 ```javascript
 function hello() {
   console.log("Olá");
 }
 ```
-````
 
 ```bash
 ls -la
 ```
-
+````
 
 ## Citações
+
 ```markdown
 > Esta é uma citação
 > Linha 2 da citação
@@ -74,6 +82,7 @@ ls -la
 ```
 
 ## Separadores
+
 ```markdown
 ---
 *** 
@@ -81,6 +90,7 @@ ___
 ```
 
 ## Tabelas
+
 ```markdown
 | Coluna 1 | Coluna 2 | Coluna 3 |
 |----------|----------|----------|
@@ -89,6 +99,7 @@ ___
 ```
 
 ## Listas de Verificação
+
 ```markdown
 - [x] Tarefa concluída
 - [ ] Tarefa pendente
@@ -96,6 +107,7 @@ ___
 ```
 
 ## Escape de Caracteres
+
 ```markdown
 \# Isso não é um título
 \* Isso não é uma lista
