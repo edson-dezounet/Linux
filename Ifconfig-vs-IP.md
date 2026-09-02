@@ -6,14 +6,15 @@ lshw -class network
 
 ## Configurando interfaces, rotas e verficando serviços rodando
 
-Antigo      Novo
-arp         ip n (ip neighbor)
-ifconfig    ip a (ip addr), ip link, ip -s (ip -stats)
-iptunnel    ip tunnel
-iwconfig    iw
-nameif      ip link, ifrename
-netstat     ss,    ip route (for netstat -r), ip -s link (for netstat -i), ip maddr (for netstat -g)
-route       ip r (ip route)
+|Antigo |Novo |
+|-------|-----|
+|arp |  ip n (ip neighbor) |
+|ifconfig | ip a (ip addr), ip link, ip -s (ip -stats) |
+|iptunnel | ip tunnel |
+|iwconfig | iw |
+|nameif | ip link, ifrename |
+|netstat | ss, ip route (for netstat -r), ip -s link (for netstat -i), ip maddr (for netstat -g) |
+|route |  ip r (ip route) |
 
 ## Exemplos
 
@@ -69,8 +70,11 @@ sysctl -p
 ## Modificando o Grub
 
 > vim  /etc/default/grub
+
+```bash
 GRUB_CMDLINE_LINUX_DEFAULT="quiet splash ipv6.disable=1"
 GRUB_CMDLINE_LINUX="ipv6.disable=1"
+```
 
 ```bash
 update-grub
