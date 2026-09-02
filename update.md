@@ -1,20 +1,20 @@
 ## Script que facilita a atualização do sistema
 
-### Agende ele no crontab e mantenha o sistema sempre atualizado
-
 `vim /root/scripts/update.sh`
-> Adicione o conteúdo abaixo e salve
+> Adicione o conteúdo abaixo desconentando a linha referente a sua distribruição e salve.
 
 ```bash
 #!/bin/bash
 # Debian e derivados
-apt update && apt -y full-upgrade && apt -y autoremove && apt -y clean all
+#apt update && apt -y full-upgrade && apt -y autoremove && apt -y clean all
 
 # RedHat e derivados
-dnf -y upgrade && dnf -y autoremove && dnf -y clean all
+#dnf -y upgrade && dnf -y autoremove && dnf -y clean all
 ```
 
-## Exemplo crontab
+## Agende ele no crontab e mantenha o sistema sempre atualizado
+
+### Exemplo crontab
 
 `cat /etc/crontab`
 

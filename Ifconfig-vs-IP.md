@@ -6,15 +6,15 @@ lshw -class network
 
 ## Configurando interfaces, rotas e verficando serviços rodando
 
-|Antigo |Novo |
-|-------|-----|
-|arp |  ip n (ip neighbor) |
-|ifconfig | ip a (ip addr), ip link, ip -s (ip -stats) |
-|iptunnel | ip tunnel |
-|iwconfig | iw |
-|nameif | ip link, ifrename |
-|netstat | ss, ip route (for netstat -r), ip -s link (for netstat -i), ip maddr (for netstat -g) |
-|route |  ip r (ip route) |
+| Comando antigo | Comando novo |
+| ------- | ----- |
+| arp | ip n (ip neighbor) |
+| ifconfig | ip a (ip addr), ip link, ip -s (ip -stats) |
+| iptunnel  | ip tunnel |
+| iwconfig | iw |
+| nameif | ip link, ifrename |
+| netstat | ss, ip route (for netstat -r), ip -s link (for netstat -i), ip maddr (for netstat -g) |
+| route | ip r (ip route) |
 
 ## Exemplos
 
@@ -56,10 +56,13 @@ sudo sysctl -w net.ipv6.conf.default.disable_ipv6=1
 sudo sysctl -w net.ipv6.conf.lo.disable_ipv6=1
 ```
 
-> vim /etc/sysctl.conf
+`vim /etc/sysctl.conf`
+
+```bash
 net.ipv6.conf.all.disable_ipv6=1
 net.ipv6.conf.default.disable_ipv6=1
 net.ipv6.conf.lo.disable_ipv6=1
+```
 
 ## For the settings to take effect use
 
@@ -69,7 +72,7 @@ sysctl -p
 
 ## Modificando o Grub
 
-> vim  /etc/default/grub
+`vim  /etc/default/grub`
 
 ```bash
 GRUB_CMDLINE_LINUX_DEFAULT="quiet splash ipv6.disable=1"
