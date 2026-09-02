@@ -1,0 +1,1 @@
+Configurações personalizadas e comandos
