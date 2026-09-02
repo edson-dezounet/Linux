@@ -1,10 +1,12 @@
-## Listando as interfaces de rede
+## Configurando interfaces, rotas e desabilitando o IPv6
+
+### Listando as interfaces de rede
 
 ```bash
 lshw -class network
 ```
 
-## Configurando interfaces, rotas e verficando serviços rodando
+### Configurando interfaces, rotas e verficando serviços rodando
 
 | Comando antigo | Comando novo |
 | ------- | ----- |
@@ -16,7 +18,7 @@ lshw -class network
 | netstat | ss, ip route (for netstat -r), ip -s link (for netstat -i), ip maddr (for netstat -g) |
 | route | ip r (ip route) |
 
-## Exemplos
+### Exemplos
 
 ```bash
 # Configurando o IP na interface em1
@@ -43,7 +45,7 @@ ip link set em1 mtu 9000
 ip link set em1 promisc on
 ```
 
-## Desabilitando IPv6
+### Desabilitando IPv6
 
 ```bash
 sudo sysctl -w net.ipv6.conf.all.disable_ipv6=1
@@ -59,13 +61,13 @@ net.ipv6.conf.default.disable_ipv6=1
 net.ipv6.conf.lo.disable_ipv6=1
 ```
 
-## Para aplicar as configurações via CLI
+### Para aplicar as configurações via CLI
 
 ```bash
 sysctl -p
 ```
 
-## Modificando o Grub para não carregar o IPv6
+### Modificando o Grub para não carregar o IPv6
 
 `vim  /etc/default/grub`
 
