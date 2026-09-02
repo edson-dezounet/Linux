@@ -33,3 +33,7 @@ rndc flush && rndc reload && rndc dumpdb -cache
 
 FOR
 for a in {1..10}; do curl https://<URL>/; sleep 2; done
+
+
+CURL
+curl https://ipinfo.io/8.8.8.8
