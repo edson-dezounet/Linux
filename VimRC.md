@@ -14,9 +14,9 @@ set tabstop=4
 set shiftwidth=4
 ```
 
-### Mudando o thema dentro do Vim
+### Mudando o tema dentro do Vim
 
 `:color desert`
 
-- Different color schemes are available under the directory
-- ls /usr/share/vim/vim<version>/colors/
+- Há outras opções de temas no diretório padrão do Vim.
+- ls /usr/share/vim/vim"version"/colors/

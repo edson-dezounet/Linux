@@ -19,36 +19,31 @@ lshw -class network
 ## Exemplos
 
 ```bash
-# addr add Add an address
+# Configurando o IP na interface em1
  ip addr add 192.168.1.1/24 dev em1
 
-# addr del Delete an address
+# Removendo o IP da interface em1
  ip addr del 192.168.1.1/24 dev em1
 
-# route add Add an entry to the routing table
+# Adicionando a rota default vai interface em1
  ip route add default via 192.168.1.1 dev em1
 
-# Add a default route (for all addresses) via the local gateway
-# 192.168.1.1 that can be reached on device em1
-# Add a route to 192.168.1.0/24 via the gateway at 192.168.1.1
-ip route add 192.168.1.0/24 via 192.168.1.1
+# Adicionando rota para outra rede por meio de um interface diferente
+ip route add 192.168.1.0/24 via 10.10.1.1
 
 
-# link set Alter the status of the interface
-# Bring em1 online
- ip link set em1 up
-
-# Bring em1 offline
+# Alternado o status UP/DOWN das interfaces
+ip link set em1 up
 ip link set em1 down
  
-# Set the MTU on em1 to 9000
+# Configurando o tamanho do MTU
 ip link set em1 mtu 9000
  
-# Enable promiscuous mode for em1
+# Permitindo o uso de sniffers na interface
 ip link set em1 promisc on
 ```
 
-## Temporarily disables IPv6
+## Desabilitando IPv6
 
 ```bash
 sudo sysctl -w net.ipv6.conf.all.disable_ipv6=1
@@ -64,13 +59,13 @@ net.ipv6.conf.default.disable_ipv6=1
 net.ipv6.conf.lo.disable_ipv6=1
 ```
 
-## For the settings to take effect use
+## Para aplicar as configurações via CLI
 
 ```bash
 sysctl -p
 ```
 
-## Modificando o Grub
+## Modificando o Grub para não carregar o IPv6
 
 `vim  /etc/default/grub`
 
