@@ -18,5 +18,5 @@ set shiftwidth=4
 
 `:color desert`
 
->Different color schemes are available under the directory
->ls /usr/share/vim/vim<version>/colors/
+- Different color schemes are available under the directory
+- ls /usr/share/vim/vim<version>/colors/
