@@ -2,6 +2,9 @@
 
 ### Agende ele no crontab e mantenha o sistema sempre atualizado
 
+`vim /root/scripts/update.sh`
+> Adicione o conteúdo abaixo e salve
+
 ```bash
 #!/bin/bash
 # Debian e derivados
