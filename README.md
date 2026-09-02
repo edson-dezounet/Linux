@@ -1,1 +1,1 @@
-Configurações personalizadas e comandos
+Dicas, Comandos e scripts
