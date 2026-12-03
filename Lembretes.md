@@ -45,6 +45,8 @@ rndc flush && rndc reload && rndc dumpdb -cache
 
 ```bash
 for a in {1..10}; do curl https://<URL>/; sleep 2; done
+
+for ((i=1;i<=10;i++)); do echo $i; done
 ```
 
 ## CURL - Exemplos
